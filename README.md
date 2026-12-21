@@ -27,15 +27,6 @@ The project uses text preprocessing, tokenization, sequence padding, and a Simpl
 - Deep Learning
 - Natural Language Processing (NLP)
 
-## 📂 Project Structure
-
-```text
-RNN-Sentiment-Analysis/
-│
-├── RNN.ipynb
-├── rnn_sentiment_analysis_dataset.csv
-└── README.md
-```
 
 ## ⚙️ Project Workflow
 
